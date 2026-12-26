@@ -40,9 +40,9 @@ function canGenPoints(){
 function getPointGen() {
 	if(!canGenPoints())
 		return new Decimal(0)
-	 if (hasUpgrade('p', 11)) mult = mult.times(2)
-	 if (hasUpgrade('p', 12)) mult = mult.times(2)
 	let gain = new Decimal(1)
+	if (hasUpgrade('p', 11)) mult = mult.times(2)
+	if (hasUpgrade('p', 12)) mult = mult.times(2)
 	return gain
 }
 
