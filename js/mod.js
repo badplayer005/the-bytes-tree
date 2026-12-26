@@ -1,7 +1,7 @@
 let modInfo = {
-	name: "The ??? Tree",
-	author: "nobody",
-	pointsName: "points",
+	name: "The Bytes Tree",
+	author: "coolgamer116",
+	pointsName: "bits",
 	modFiles: ["layers.js", "tree.js"],
 
 	discordName: "",
@@ -40,7 +40,8 @@ function canGenPoints(){
 function getPointGen() {
 	if(!canGenPoints())
 		return new Decimal(0)
-
+	 if (hasUpgrade('p', 11)) mult = mult.times(2)
+	 if (hasUpgrade('p', 12)) mult = mult.times(2)
 	let gain = new Decimal(1)
 	return gain
 }
